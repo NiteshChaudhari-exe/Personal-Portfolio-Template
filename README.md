@@ -1,6 +1,6 @@
 # Nitesh Chaudhari — Portfolio
 
-Modern, responsive portfolio built with Next.js (App Router) showcasing projects, blogs, and contact information.
+Modern, responsive portfolio template built with Next.js (App Router) showcasing projects, blogs, and contact information.
 
 **Status:** [✅ Live Preview](https://nitesh-chaudhari.vercel.app/)
 
